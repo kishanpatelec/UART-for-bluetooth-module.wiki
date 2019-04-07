@@ -14,12 +14,19 @@ Here Here I have used
 
                       2. Transmitter : Mobile phone (in which bluetooth terminal is installed)
                          Receiver : FPGA 
-(In both cases our connection will be establish using bluetooth module HC-05. Both side we require bluetooth module.) 
-Here both the bluetooth modules 
+(In both cases our connection will be establish using bluetooth module HC-05. Both side we require bluetooth module. In mobile we have bluetooth in built so we use that one but one is connected to the FPGA board.) 
+Here I have chosen the default baud-rate of HC-05 38400 bps. So according to that we have to transmit the every bit. We need to install the bluetooth terminal app in mobile. From that we can send or receive the databyte from mobile. 
+
+![](https://en.wikipedia.org/wiki/File:UART_timing_diagram.svg) 
+
 1. FPGA as a transmitter :
 
-![](https://en.wikipedia.org/wiki/File:UART_timing_diagram.svg)
-
 In this I have created one small memory for data which we want to transmit. But that 8-bit of data goes in serially like above manner.
-In this case we will connect the RX pin to the data_out(1-bit) pin of the FPGA and gnd pin of HC-05 is connected with any GND pin of
+In this case we will connect the RX pin to the data_out(1-bit) pin of the FPGA and gnd pin of HC-05 is connected with any GND pin of on board FPGA.
+First bit is start bit then data of eight bit from LSB to MSB order and then stop bit. This is the frame 10 bit for every 8 bit of data.
+Once we load the code in FPGA after that we need to pair our bluetooth module (which is connected to FPGA) and mobile's bluetooth.
+Then after the predefined data written in FPGA module will be send to mobile.
+    
+2. FPGA as a receiver :
+In this I have created on 
 
