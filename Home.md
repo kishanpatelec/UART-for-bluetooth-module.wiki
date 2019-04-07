@@ -14,5 +14,4 @@ Here Here I have used
 
                       2. Transmitter : Mobile phone (in which bluetooth terminal is installed)
                          Receiver : FPGA 
-
-In both cases our connection will be establish using bluetooth module HC-05. Both side we require bluetooth module. 
+(In both cases our connection will be establish using bluetooth module HC-05. Both side we require bluetooth module.) 
