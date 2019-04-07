@@ -15,3 +15,7 @@ Here Here I have used
                       2. Transmitter : Mobile phone (in which bluetooth terminal is installed)
                          Receiver : FPGA 
 (In both cases our connection will be establish using bluetooth module HC-05. Both side we require bluetooth module.) 
+Here both the bluetooth modules 
+1. FPGA as a transmitter :
+
+![](https://en.wikipedia.org/wiki/File:UART_timing_diagram.svg)
