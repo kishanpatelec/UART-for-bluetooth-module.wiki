@@ -8,6 +8,7 @@ UARTs transmit data asynchronously, which means there is no clock signal to sync
 When the receiving UART detects a start bit, it starts to read the incoming bits at a specific frequency known as the baud rate. Baud rate is a measure of the speed of data transfer, expressed in bits per second (bps). Both UARTs must operate at about the same baud rate.
 
 Here Here I have used 
+
                       1. Transmitter : FPGA 
                          Receiver :  Mobile phone (in which bluetooth terminal is installed) as receiver
 
