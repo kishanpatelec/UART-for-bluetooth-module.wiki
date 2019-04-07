@@ -19,3 +19,7 @@ Here both the bluetooth modules
 1. FPGA as a transmitter :
 
 ![](https://en.wikipedia.org/wiki/File:UART_timing_diagram.svg)
+
+In this I have created one small memory for data which we want to transmit. But that 8-bit of data goes in serially like above manner.
+In this case we will connect the RX pin to the data_out(1-bit) pin of the FPGA and gnd pin of HC-05 is connected with any GND pin of
+
